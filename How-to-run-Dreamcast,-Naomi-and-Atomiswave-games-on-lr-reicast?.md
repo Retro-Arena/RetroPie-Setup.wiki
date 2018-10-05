@@ -29,6 +29,11 @@ Place your BIOS files in: `/home/pigaming/RetroPie/BIOS/dc`
 ## Atomiswave/Naomi Roms
 You will need roms that worked on nullDC Naomi. These will typically be `.dat`/`.lst` or `.bin`/`.lst` pairs.
 
+Place your `.lst`/`.bin` or `.lst`/`.chd` pairs files in: `/home/pigaming/RetroPie/roms/naomi` for Naomi
+Place your `.lst`/`.bin` or `.lst`/`.chd` pairs files in: `/home/pigaming/RetroPie/roms/atomiswave` for Atomiswave
+
+If you prefer not to split your roms between Naomi and Atomiswave, either folder will work and launch the game without issue.
+
 **Note:** Mame roms are not supported. Atomiswave to Naomi GD-Rom converted roms are supported.
 
 ## Automatic US/JP BIOS Selector
