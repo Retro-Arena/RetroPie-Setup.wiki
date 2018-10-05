@@ -20,7 +20,7 @@ Currently, CHDv4 files are supported. CHDv5 works with some performance issues.
 ## Atomiswave/Naomi BIOS
 Download `naomi.zip` BIOS pack that is used for Demul emulator.
 
-Extract `epr-21576h.bin` and rename it as `naomi_boot_jp.bin`. This is the Japanese BIOS. In the same zip file, extract `epr-21577e.bin` and rename it as `naomi_boot_us.bin`. This is the USA BIOS.
+Extract `epr-21576h.bin` and rename it as `naomi_boot_jp.bin`. This is the Japanese BIOS. In the same zip file, extract `epr-21577e.bin` and rename it as `naomi_boot_us.bin`. This is the US BIOS.
 
 Place your BIOS files in: `/home/pigaming/RetroPie/BIOS/dc`
 * naomi_boot_jp.bin
