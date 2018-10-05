@@ -39,4 +39,5 @@ Some games such as `Capcom vs. SNK - Millennium Fight 2000 Pro` will only boot w
 To ensure the automatic BIOS selector works, ensure your `.lst` file is using Mame rom file naming standards. For example, the `.lst` filename for Capcom vs. SNK - Millennium Fight 2000 Pro should be `cvsgd.lst`.
 
 [You can find existing .lst files here](https://github.com/Retro-Arena/xu4-bins/tree/master/lst)
+
 **Note:** These files already follow the Mame rom file naming standards
