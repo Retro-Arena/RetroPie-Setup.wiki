@@ -53,7 +53,7 @@ The ORA v1.5 image has an automatic US or JP BIOS selector.
 
 Some games such as `Capcom vs. SNK - Millennium Fight 2000 Pro` will only boot with the JP BIOS. Other games such as `Cannon Spike` will display English localized text if the US BIOS is used.
 
-To ensure the automatic BIOS selector works, ensure your `.lst` file is using Mame rom file naming standards. For example, the `.lst` filename for Capcom vs. SNK - Millennium Fight 2000 Pro should be `cvsgd.lst`. The selector will use the US by default unless a JP bios is required.
+To ensure the automatic BIOS selector works, ensure your `.lst` file is using Mame rom file naming standards. For example, the `.lst` filename for Capcom vs. SNK - Millennium Fight 2000 Pro should be `cvsgd.lst`. The selector will use the US bios by default unless a JP bios is required for specific roms.
 
 [You can find existing .lst files here](https://github.com/Retro-Arena/xu4-bins/tree/master/lst)
 
