@@ -3,7 +3,9 @@ The ORA v1.5 image has lr-reicast as the default emulator for Dreamcast, Naomi a
 
 # Dreamcast
 ## Dreamcast BIOS
-Place your BIOS files in: `/home/pigaming/RetroPie/BIOS/dc`
+Place your BIOS files in:
+
+`/home/pigaming/RetroPie/BIOS/dc`
 
 * dc_boot.bin
 * dc_flash.bin
@@ -11,7 +13,9 @@ Place your BIOS files in: `/home/pigaming/RetroPie/BIOS/dc`
 [Click here for more information on Dreamcast BIOS and rom setup](https://github.com/RetroPie/RetroPie-Setup/wiki/Dreamcast)
 
 ## Dreamcast Roms
-Place your `.cdi`, `.gdi`, or `.chd` files in: `/home/pigaming/RetroPie/roms/dreamcast`
+Place your `.cdi`, `.gdi`, or `.chd` files in:
+
+`/home/pigaming/RetroPie/roms/dreamcast`
 
 Currently, CHDv4 files are supported. CHDv5 works with some performance issues.
 
@@ -22,16 +26,23 @@ Download `naomi.zip` BIOS pack that is used for Demul emulator.
 
 Extract `epr-21576h.bin` and rename it as `naomi_boot_jp.bin`. This is the Japanese BIOS. In the same zip file, extract `epr-21577e.bin` and rename it as `naomi_boot_us.bin`. This is the US BIOS.
 
-Place your BIOS files in: `/home/pigaming/RetroPie/BIOS/dc`
+Place your BIOS files in:
+
+`/home/pigaming/RetroPie/BIOS/dc`
+
 * naomi_boot_jp.bin
 * naomi_boot_us.bin
 
 ## Atomiswave/Naomi Roms
-You will need roms that worked on nullDC Naomi. These will typically be `.dat`/`.lst` or `.bin`/`.lst` pairs.
+You will need roms that worked on nullDC Naomi. These will typically be `.lst`/`.bin` or `.lst`/`.dat` pairs.
 
-Place your `.lst`/`.bin` or `.lst`/`.chd` pairs files in: `/home/pigaming/RetroPie/roms/naomi` for Naomi
+Place your `.lst`/`.bin` or `.lst`/`.dat` pairs files in:
 
-Place your `.lst`/`.bin` or `.lst`/`.chd` pairs files in: `/home/pigaming/RetroPie/roms/atomiswave` for Atomiswave
+`/home/pigaming/RetroPie/roms/naomi` for Naomi 
+
+And
+
+`/home/pigaming/RetroPie/roms/atomiswave` for Atomiswave
 
 If you prefer not to split your roms between Naomi and Atomiswave, either folder will work and launch the game without issue.
 
