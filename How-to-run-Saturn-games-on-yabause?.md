@@ -18,4 +18,4 @@ Direct loading of `.img` and `.bin` files are not supported as they do not load 
 ## Controller Configuration
 It is assumed you already configured your controller(s) in EmulationStation. Once you have loaded your game, you can press `Select` on your controller to bring the menu that will allow you to configure your controllers on screen.
 
-**Note:** The public release of ORA v1.5.0 image has a bug with controllers being swapped in the emulator. To fix this issue, go update the emulator in `RetroPie Setup -> Manage Packages -> exp -> yabause -> Update from Binary`. The ORA v1.5.1 has this issue corrected.
+**Note:** The public release of ORA v1.5.0 image has a bug with controllers being swapped in the emulator. To fix this issue, go update the emulator in `RetroPie Setup -> Manage Packages -> exp -> yabause -> Update from Binary`. The ORA v1.5.1 image has this issue corrected.
