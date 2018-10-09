@@ -1,0 +1,21 @@
+# Using yabause on ORA Image
+The ORA v1.5 image has yabause as the default emulator for Sega Saturn system. Here's how you can get it running.
+
+## BIOS
+Place your BIOS file in:
+
+`/home/pigaming/RetroPie/BIOS/`
+
+* saturn_bios.bin
+
+## Roms
+Place your `.cue` and `.bin` files in:
+
+`/home/pigaming/RetroPie/roms/saturn`
+
+Direct loading of `.img` and `.bin` files are not supported as they do not load audio tracks. You must use a `.cue` file with a `.bin` file. `.zip` files of images are not supported.
+
+## Controller Configuration
+Once you have loaded your game, you can press `Select` on your controller to bring the menu that will allow you to configure your controllers on screen.
+
+**Note:** The public release of ORA v1.5 image has a bug with controllers being swapped in the emulator. To fix this issue, go update the emulator in `RetroPie Setup -> Manage Packages -> exp -> yabause -> Update from Binary`
