@@ -18,7 +18,7 @@ Place your BIOS files in:
 | dc_flash.bin | USA | 0a93f7940c455905bea6e392dfde92a4 | c611b498 | |
 | dc_flash.bin | Europe | 23df18aa53c8b30784cd9a84e061d008 | b7e5aeeb | |
 | dc_flash.bin | Japan | 69c036adfca4ebea0b0c6fa4acfc8538 | 5f92bf76 | |
-| dc_flash.bin | Clock Fixed | 2F818338F47701C606ADE664A3E16A8A | |
+| dc_flash.bin | Clock Fixed | 2F818338F47701C606ADE664A3E16A8A | Hack |
 | dc_boot.bin | World | D552D8B577FAA079E580659CD3517F86 | |
 | dc_boot.bin | Free | d407fcf70b56acb84b8c77c93b0e5327 | 61d5613f | Hack |
 | dc_flash.bin | Free | 93a9766f14159b403178ac77417c6b68 | e0d202a2 | Hack |
@@ -47,10 +47,11 @@ Place your BIOS files in:
 * naomi_boot_jp.bin
 * naomi_boot_us.bin
 
-| File | Region | md5sum |
+| File | Region | md5sum | CRC32 | Comment |
 | :--: | :--: | :--: | :--: | :--: |
-| naomi_boot_jp.bin | Japan | 3BFFAFAC42A7767D8DCECF771F5552BA |
-| naomi_boot_us.bin | USA | 3AAD8A5FBBD4F037306BBA346A571241 |
+| naomi_boot_jp.bin | Japan | 3BFFAFAC42A7767D8DCECF771F5552BA | | |
+| naomi_boot_us.bin | USA | 3AAD8A5FBBD4F037306BBA346A571241 | | |
+
 
 ## Atomiswave/Naomi Roms
 You will need roms that worked on nullDC Naomi. These will typically be `.lst`/`.bin` or `.lst`/`.dat` pairs.
