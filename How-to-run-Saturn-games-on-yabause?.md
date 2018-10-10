@@ -17,7 +17,7 @@ Place your `.cue` and `.bin` files in:
 
 `/home/pigaming/RetroPie/roms/saturn`
 
-Direct loading of `.img` and `.bin` files are not supported as they do not load audio tracks. You must use a `.cue` file with a `.bin` file. Loading of `.zip` file is not supported.
+Direct loading of `.img` and `.bin` files are not supported as they do not load audio tracks. You must use a `.cue` file with a `.bin` file. Loading of `.zip` file or any other file format is not supported officially even if it works.
 
 ## Controller Configuration
 It is assumed you already configured your controller(s) in EmulationStation. Once you have loaded your game, you can press `Select` on your controller to bring the menu that will allow you to configure your controllers on screen.
