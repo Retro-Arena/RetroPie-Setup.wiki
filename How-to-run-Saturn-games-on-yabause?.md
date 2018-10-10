@@ -8,6 +8,10 @@ Place your BIOS file in:
 
 * saturn_bios.bin
 
+| File | Region | md5sum | CRC32 | Comment |
+| :--: | :--: | :--: | :--: | :--: |
+| saturn_bios.bin | Japan | 3240872c70984b6cbfda1586cab68dbe | | |
+
 ## Roms
 Place your `.cue` and `.bin` files in:
 
