@@ -2,6 +2,8 @@
 The ORA v1.5 image has yabause as the default emulator for Sega Saturn system. Here's how you can get it running.
 
 ## BIOS
+We suggest using a Region Free BIOS as there is no BIOS selector within the emulator.
+
 Place your BIOS file in:
 
 `/home/pigaming/RetroPie/BIOS/`
@@ -12,8 +14,6 @@ Place your BIOS file in:
 | :--: | :--: | :--: | :--: | :--: |
 | saturn_bios.bin | Free | bde8d6225194b1be7d7127f9f5a7bb29 | | |
 | saturn_bios.bin | Japan | 3240872c70984b6cbfda1586cab68dbe | | |
-
-We suggest using a Region Free BIOS as there is no BIOS selector within the emulator.
 
 ## Roms
 Place your `.cue` and `.bin` files in:
