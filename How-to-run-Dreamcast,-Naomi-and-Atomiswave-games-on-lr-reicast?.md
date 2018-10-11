@@ -68,6 +68,8 @@ If you prefer not to split your roms between Naomi and Atomiswave, either folder
 
 **Note:** Mame roms are not supported. Atomiswave to Naomi GD-Rom converted roms are supported.
 
+[You can find existing .LST files here](https://github.com/Retro-Arena/xu4-bins/tree/master/lst)
+
 ## Atomiswave/Naomi BIOS Selector
 The ORA v1.5 image has an automatic US or JP BIOS selector. Some games such as `Capcom vs. SNK - Millennium Fight 2000 Pro` will only boot with the JP BIOS. Other games such as `Cannon Spike` will load the US region version with English localization if the US BIOS is used.
 
