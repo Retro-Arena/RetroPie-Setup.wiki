@@ -10,7 +10,10 @@ Place your BIOS file in:
 
 | File | Region | md5sum | CRC32 | Comment |
 | :--: | :--: | :--: | :--: | :--: |
+| saturn_bios.bin | Free | bde8d6225194b1be7d7127f9f5a7bb29 | | |
 | saturn_bios.bin | Japan | 3240872c70984b6cbfda1586cab68dbe | | |
+
+We suggest using a Region Free BIOS as there is no BIOS selector within the emulator.
 
 ## Roms
 Place your `.cue` and `.bin` files in:
