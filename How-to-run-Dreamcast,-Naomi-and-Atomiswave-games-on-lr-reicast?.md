@@ -105,3 +105,6 @@ Mame Naming Convention
 * sfz3ugd.lst
 * trgheart.lst
 * trizeal.lst
+
+## Compatibility List
+We are working on a compatibility list. In the meanwhile, [refer to this page](https://github.com/libretro/reicast-emulator/issues/136)
