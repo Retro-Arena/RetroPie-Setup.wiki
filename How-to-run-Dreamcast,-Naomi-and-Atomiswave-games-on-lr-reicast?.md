@@ -68,7 +68,7 @@ If you prefer not to split your roms between Naomi and Atomiswave, either folder
 
 **Note:** Mame roms are not supported. Atomiswave to Naomi GD-Rom converted roms are supported.
 
-## Automatic US/JP BIOS Selector
+## Atomiswave/Naomi BIOS Selector
 The ORA v1.5 image has an automatic US or JP BIOS selector. Some games such as `Capcom vs. SNK - Millennium Fight 2000 Pro` will only boot with the JP BIOS. Other games such as `Cannon Spike` will load the US region version with English localization if the US BIOS is used.
 
 By default, the following LST filenames below will load the JP BIOS, otherwise it will load the US BIOS. If you get an "Error 02" on the Naomi logo during boot AND it is not one of the games below, please report it to our [Discord channel](https://discord.gg/zPy8Psx).
@@ -106,5 +106,5 @@ Mame Naming Convention
 * trgheart.lst
 * trizeal.lst
 
-## Compatibility List
+## Atomiswave/Naomi Compatibility List
 We are working on a compatibility list. In the meanwhile, [refer to this page](https://github.com/libretro/reicast-emulator/issues/136)
