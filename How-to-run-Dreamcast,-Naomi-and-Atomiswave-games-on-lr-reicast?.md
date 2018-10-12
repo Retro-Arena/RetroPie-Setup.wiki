@@ -75,49 +75,30 @@ The ORA v1.5 image has an automatic US or JP BIOS selector. Some games such as `
 
 By default, the following LST filenames below will load the JP BIOS, otherwise it will load the US BIOS. If you get an "Error 02" on the Naomi logo during boot AND it is not one of the games below, please report it to our [Discord channel](https://discord.gg/zPy8Psx).
 
-List updated as of 2018-10-12. To get the most recent list, update RetroPie-Setup script.
+**JP BIOS Only Games**
+List updated as of 2018-10-12. To get the most recent list, update RetroPie-Setup script. You can choose to use either the long name or Mame naming format.
 
-Full Game Names
-* Capcom vs. SNK - Millennium Fight 2000 Pro.lst
-* Chaos Field.lst
-* Guilty Gear XX #Reload (Rev A).lst
-* Guilty Gear XX Slash (Rev A).lst
-* Jingi Storm - The Arcade.lst
-* Kurukuru Chameleon.lst
-* Mamonoro.lst
-* Melty Blood Act Cadenza.lst
-* Melty Blood Act Cadenza (Ver B).lst
-* Melty Blood Act Cadenza (Ver B2).lst
-* Moeru Casinyo.lst
-* Psyvariar 2 - The Will To Fabricate.lst
-* Senko No Ronde.lst
-* Senko No Ronde (Rev A).lst
-* Senko No Ronde Special.lst
-* Shooting Love 2007.lst
-* Street Fighter Zero 3 Upper.lst
-* Trigger Heart Exelica (Rev A).lst
-* Trizeal.lst
-
-Mame Naming Convention
-* cvsgd.lst
-* cfield.lst
-* ggxxrl.lst
-* ggxxsla.lst
-* jingystm.lst
-* kurucham.lst
-* mamonoro.lst
-* meltyb.lst
-* meltyba.lst
-* meltybld.lst
-* moeru.lst
-* psyvar2.lst
-* senko.lst
-* senkoo.lst
-* senkosp.lst
-* sl2007.lst
-* sfz3ugd.lst
-* trgheart.lst
-* trizeal.lst
+| Long Name | Mame Format |
+| :--: | :--: |
+| Capcom vs. SNK - Millennium Fight 2000 Pro.lst | cvsgd.lst |
+| Chaos Field.lst | cfield.lst |
+| Guilty Gear XX #Reload (Rev A).lst | ggxxrl.lst |
+| Guilty Gear XX Slash (Rev A).lst | ggxxsla.lst |
+| Jingi Storm - The Arcade.lst | jingystm.lst |
+| Kurukuru Chameleon.lst | kurucham.lst |
+| Mamonoro.lst | mamonoro.lst |
+| Melty Blood Act Cadenza.lst | meltyb.lst |
+| Melty Blood Act Cadenza (Ver B).lst | meltyba.lst |
+| Melty Blood Act Cadenza (Ver B2).lst | meltybld.lst |
+| Moeru Casinyo.lst | moeru.lst |
+| Psyvariar 2 - The Will To Fabricate.lst | psyvar2.lst |
+| Senko No Ronde.lst | senko.lst |
+| Senko No Ronde (Rev A).lst | senkoo.lst |
+| Senko No Ronde Special.lst | senkosp.lst |
+| Shooting Love 2007.lst | sl2007.lst |
+| Street Fighter Zero 3 Upper.lst | sfz3ugd.lst |
+| Trigger Heart Exelica (Rev A).lst | trgheart.lst |
+| Trizeal.lst | trizeal.lst |
 
 ## Atomiswave/Naomi Compatibility List
 We are working on a compatibility list. In the meanwhile, [refer to this page](https://github.com/libretro/reicast-emulator/issues/136)
