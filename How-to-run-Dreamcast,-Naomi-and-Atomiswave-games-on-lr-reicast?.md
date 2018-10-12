@@ -76,7 +76,8 @@ The ORA v1.5 image has an automatic US or JP BIOS selector. Some games such as `
 By default, the following LST filenames below will load the JP BIOS, otherwise it will load the US BIOS. If you get an "Error 02" on the Naomi logo during boot AND it is not one of the games below, please report it to our [Discord channel](https://discord.gg/zPy8Psx).
 
 **JP BIOS Only Games**
-List updated as of 2018-10-12. To get the most recent list, update RetroPie-Setup script. You can choose to use either the long name or Mame naming format.
+
+List updated as of 2018-10-12. To get the most recent list, update RetroPie-Setup script. You can choose to use either the long name or Mame naming format for your LST files.
 
 | Long Name | Mame Format |
 | :--: | :--: |
