@@ -10,14 +10,4 @@
 [Refer to this page for additional information](https://github.com/RetroPie/RetroPie-Setup/wiki/Running-ROMs-from-a-USB-drive)
 
 ## Using an NTFS formatted USB Drive
-Mounting an NTFS drive has severe performance issues due to the `sync` flag. This flag can be disabled using the command below in the terminal. By disabling the `sync` option, the performance will return to normal.
-
-**Please be advised that this command may cause data loss to your drive in the event of sudden power loss. Proceed with caution.**
-
-Login as `pigaming` then run
-
-`sudo wget -O /etc/usbmount/usbmount.conf https://pastebin.com/raw/9pf9RZez && sudo dos2unix /etc/usbmount/usbmount.conf`
-
-To revert back to original configuration, login as `pigaming` and run
-
-`sudo wget -O /etc/usbmount/usbmount.conf https://pastebin.com/raw/P9TcKGBN && sudo dos2unix /etc/usbmount/usbmount.conf`
+Mounting an NTFS drive has severe performance issues and is not supported at this time.
