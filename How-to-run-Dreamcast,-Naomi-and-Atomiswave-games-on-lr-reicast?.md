@@ -75,15 +75,23 @@ The ORA v1.5 image has an automatic US or JP BIOS selector. Some games such as `
 
 By default, the following LST filenames below will load the JP BIOS, otherwise it will load the US BIOS. If you get an "Error 02" on the Naomi logo during boot AND it is not one of the games below, please report it to our [Discord channel](https://discord.gg/zPy8Psx).
 
+List updated as of 2018-10-12. To get the most recent list, update RetroPie-Setup script.
+
 Full Game Names
 * Capcom vs. SNK - Millennium Fight 2000 Pro.lst
 * Chaos Field.lst
 * Guilty Gear XX #Reload (Rev A).lst
 * Guilty Gear XX Slash (Rev A).lst
 * Jingi Storm - The Arcade.lst
+* Kurukuru Chameleon.lst
 * Mamonoro.lst
+* Melty Blood Act Cadenza.lst
+* Melty Blood Act Cadenza (Ver B).lst
 * Melty Blood Act Cadenza (Ver B2).lst
+* Moeru Casinyo.lst
 * Psyvariar 2 - The Will To Fabricate.lst
+* Senko No Ronde.lst
+* Senko No Ronde (Rev A).lst
 * Senko No Ronde Special.lst
 * Shooting Love 2007.lst
 * Street Fighter Zero 3 Upper.lst
@@ -96,14 +104,17 @@ Mame Naming Convention
 * ggxxrl.lst
 * ggxxsla.lst
 * jingystm.lst
+* kurucham.lst
 * mamonoro.lst
 * meltyb.lst
 * meltyba.lst
 * meltybld.lst
+* moeru.lst
 * psyvar2.lst
 * senko.lst
 * senkoo.lst
 * senkosp.lst
+* sl2007.lst
 * sfz3ugd.lst
 * trgheart.lst
 * trizeal.lst
