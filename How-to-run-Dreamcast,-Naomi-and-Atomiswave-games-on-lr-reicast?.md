@@ -84,7 +84,7 @@ By default, the following LST filenames below will load the JP BIOS, otherwise i
 
 ### Force JP BIOS
 
-If you want to force the JP BIOS, append the LST filename to include `(Japan)`. For example: `Karous (Japan).lst` will use the JP BIOS. `Karous Japan.lst` will load the US BIOS as it does **not** include the parenthesis characters. `Karous.lst` will use the US BIOS.
+If you want to force the JP BIOS, append the LST filename to include `(Japan)`. It's important to note that `Karous (Japan).lst` will load the JP BIOS while `Karous Japan.lst` will load the US BIOS as its missing `(` and `)` around `Japan`.
 
 ## Atomiswave/Naomi Roms
 
