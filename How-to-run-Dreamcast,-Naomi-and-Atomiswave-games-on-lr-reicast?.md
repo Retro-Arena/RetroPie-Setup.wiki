@@ -36,6 +36,9 @@ Currently, CHDv4 files are supported. CHDv5 works with some performance issues.
 # Atomiswave/Naomi
 
 ## Atomiswave/Naomi BIOS
+
+### BIOS Instructions
+
 Download `naomi.zip` BIOS pack that is used for Demul emulator.
 
 Extract `epr-21576g.bin` and rename it as `naomi_boot_jp.bin`. This is the Japanese BIOS. In the same zip file, extract `epr-21577e.bin` and rename it as `naomi_boot_us.bin`. This is the US BIOS.
@@ -52,29 +55,7 @@ Place your BIOS files in:
 | naomi_boot_jp.bin | Japan | 3bffafac42a7767d8dcecf771f5552ba | | |
 | naomi_boot_us.bin | USA | 3aad8a5fbbd4f037306bba346a571241 | | |
 
-
-## Atomiswave/Naomi Roms
-You will need roms that worked on nullDC Naomi. These will typically be `.lst`/`.bin` or `.lst`/`.dat` pairs.
-
-Place your `.lst`/`.bin` or `.lst`/`.dat` pairs files in:
-
-`/home/pigaming/RetroPie/roms/naomi` for Naomi 
-
-And
-
-`/home/pigaming/RetroPie/roms/atomiswave` for Atomiswave
-
-If you prefer not to split your roms between Naomi and Atomiswave, either folder will work and launch the game without issue.
-
-**Note:** Mame roms are not supported. Atomiswave to Naomi GD-Rom converted roms are supported.
-
-LST Files
-- [Libretro Official](https://github.com/libretro/reicast-emulator/tree/master/lst)
-- [Verified Atomiswave](https://github.com/Retro-Arena/xu4-bins/tree/master/lst-atomiswave)
-- [Verified Naomi](https://github.com/Retro-Arena/xu4-bins/tree/master/lst-naomi)
-- [Mame Format (Untested)](https://github.com/Retro-Arena/xu4-bins/tree/master/lst)
-
-## Atomiswave/Naomi BIOS Selector
+### BIOS Selector
 The ORA v1.5 image has an automatic US or JP BIOS selector. Some games such as `Capcom vs. SNK - Millennium Fight 2000 Pro` will only boot with the JP BIOS. Other games such as `Cannon Spike` will load the US region version with English localization if the US BIOS is used.
 
 By default, the following LST filenames below will load the JP BIOS, otherwise it will load the US BIOS. To get the most recent list, update RetroPie-Setup script. You can choose to use either the long name or Mame naming format for your LST files.
@@ -104,6 +85,30 @@ By default, the following LST filenames below will load the JP BIOS, otherwise i
 ### Force JP BIOS
 
 If you want to force the JP BIOS, append the LST filename to include `(Japan)`. For example: `Karous (Japan).lst` will use the JP BIOS. `Karous Japan.lst` will load the US BIOS as it does **not** include the parenthesis characters. `Karous.lst` will use the US BIOS.
+
+## Atomiswave/Naomi Roms
+
+### Rom Formats
+
+You will need roms that worked on nullDC Naomi. These will typically be `.lst`/`.bin` or `.lst`/`.dat` pairs.
+
+Place your `.lst`/`.bin` or `.lst`/`.dat` pairs files in:
+
+`/home/pigaming/RetroPie/roms/naomi` for Naomi 
+
+And
+
+`/home/pigaming/RetroPie/roms/atomiswave` for Atomiswave
+
+If you prefer not to split your roms between Naomi and Atomiswave, either folder will work and launch the game without issue.
+
+**Note:** Mame roms are not supported. Atomiswave to Naomi GD-Rom converted roms are supported.
+
+### LST Files
+- [Libretro Official](https://github.com/libretro/reicast-emulator/tree/master/lst)
+- [Verified Atomiswave](https://github.com/Retro-Arena/xu4-bins/tree/master/lst-atomiswave)
+- [Verified Naomi](https://github.com/Retro-Arena/xu4-bins/tree/master/lst-naomi)
+- [Mame Format (Untested)](https://github.com/Retro-Arena/xu4-bins/tree/master/lst)
 
 ## Error Codes
 
