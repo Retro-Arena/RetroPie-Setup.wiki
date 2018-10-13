@@ -84,9 +84,9 @@ By default, the following LST filenames below will load the JP BIOS, otherwise i
 | Jingi Storm - The Arcade.lst | jingystm.lst |
 | Kurukuru Chameleon.lst | kurucham.lst |
 | Mamonoro.lst | mamonoro.lst |
-| Melty Blood Act Cadenza.lst | meltyb.lst |
-| Melty Blood Act Cadenza (Ver B).lst | meltyba.lst |
-| Melty Blood Act Cadenza (Ver B2).lst | meltybld.lst |
+| Melty Blood Act Cadenza.lst | meltybld.lst |
+| Melty Blood Act Cadenza (Ver B).lst | meltyb.lst |
+| Melty Blood Act Cadenza (Ver B2).lst | meltyba.lst |
 | Moeru Casinyo.lst | moeru.lst |
 | Psyvariar 2 - The Will To Fabricate.lst | psyvar2.lst |
 | Senko No Ronde.lst | senko.lst |
