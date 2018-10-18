@@ -119,7 +119,7 @@ If you get an error code during boot, you will need to enter TEST mode. To do th
 Display: THIS GAME IS NOT ACCEPTABLE BY MAIN BOARD.
 
 Resolution: The game isn't compatible with US BIOS, either rename the LST file in the table above or append it with `(Japan)`
-
+****
 ### CAUTION 51
 
 Display: GAME ASSIGNMENTS ARE INCORRECT. SET CORRECTLY IN SYSTEM ASSIGNMENTS OF TEST MODE.
@@ -135,3 +135,16 @@ Resolution: Enter TEST mode. Go to `System Assignments` -> `Monitor Type` -> `Ve
 ## Atomiswave/Naomi Compatibility List
 
 We are working on a compatibility list. In the meanwhile, [refer to this page](https://github.com/libretro/reicast-emulator/issues/136)
+
+### Games with Known Issues
+- 18 Wheeler Standard (missing textures)
+- 18 Wheeler Deluxe (missing textures)
+- Lupin The Third - The Shooting (no audio)
+- Melty Blood Actress Again (black screen)
+- Outtrigger (control panel issue)
+- Sega Clay Challenge (controls issue)
+- Spikers Battle (unstable)
+- Sports Shooting USA (controls issue)
+- The King of Fighters NeoWave (black screen)
+- Virtua Tennis (unstable)
+- World Series Baseball (unstable)
