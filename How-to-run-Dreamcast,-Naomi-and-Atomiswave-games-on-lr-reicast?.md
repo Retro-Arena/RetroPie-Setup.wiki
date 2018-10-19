@@ -134,17 +134,4 @@ Resolution: Enter TEST mode. Go to `System Assignments` -> `Monitor Type` -> `Ve
 
 ## Atomiswave/Naomi Compatibility List
 
-We are working on a compatibility list. In the meanwhile, [refer to this page](https://github.com/libretro/reicast-emulator/issues/136)
-
-### Games with Known Issues
-- 18 Wheeler Standard (missing textures)
-- 18 Wheeler Deluxe (missing textures)
-- Lupin The Third - The Shooting (no audio)
-- Melty Blood Actress Again (black screen)
-- Outtrigger (control panel issue)
-- Sega Clay Challenge (controls issue)
-- Spikers Battle (unstable)
-- Sports Shooting USA (controls issue)
-- The King of Fighters NeoWave (black screen)
-- Virtua Tennis (unstable)
-- World Series Baseball (unstable)
+[Click here for the Atomiswave-Naomi Compatibility list for the XU4 only!](https://docs.google.com/spreadsheets/d/1DAFY-dUV4UgJVQ7_f3c-xo9gKSroeOID-f6rQksi0p0)
