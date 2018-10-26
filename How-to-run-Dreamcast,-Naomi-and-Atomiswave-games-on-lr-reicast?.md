@@ -58,41 +58,45 @@ Place your BIOS files in:
 ### BIOS Selector
 The ORA v1.5 image has an automatic US or JP BIOS selector. Some games such as `Capcom vs. SNK - Millennium Fight 2000 Pro` will only boot with the JP BIOS. Other games such as `Cannon Spike` will load the US region version with English localization if the US BIOS is used.
 
-By default, the following LST filenames below will load the JP BIOS, otherwise it will load the US BIOS. To get the most recent list, update RetroPie-Setup script. You can choose to use either the long name or Mame naming format for your LST files.
+By default, the following BIN filenames below will load the JP BIOS, otherwise it will load the US BIOS. To get the most recent list, update RetroPie-Setup script. You can choose to use either the long name or Mame naming format for your BIN files.
 
 | Long Name | Mame Format |
 | :--: | :--: |
-| Capcom vs. SNK - Millennium Fight 2000 Pro.lst | cvsgd.lst |
-| Chaos Field.lst | cfield.lst |
-| Guilty Gear XX #Reload (Rev A).lst | ggxxrl.lst |
-| Guilty Gear XX Slash (Rev A).lst | ggxxsla.lst |
-| Jingi Storm - The Arcade.lst | jingystm.lst |
-| Kurukuru Chameleon.lst | kurucham.lst |
-| Mamonoro.lst | mamonoro.lst |
-| Melty Blood Act Cadenza.lst | meltybld.lst |
-| Melty Blood Act Cadenza (Ver B).lst | meltyb.lst |
-| Melty Blood Act Cadenza (Ver B2).lst | meltyba.lst |
-| Moeru Casinyo.lst | moeru.lst |
-| Psyvariar 2 - The Will To Fabricate.lst | psyvar2.lst |
-| Senko No Ronde.lst | senko.lst |
-| Senko No Ronde (Rev A).lst | senkoo.lst |
-| Senko No Ronde Special.lst | senkosp.lst |
-| Shooting Love 2007.lst | sl2007.lst |
-| Street Fighter Zero 3 Upper.lst | sfz3ugd.lst |
-| Trigger Heart Exelica (Rev A).lst | trgheart.lst |
-| Trizeal.lst | trizeal.lst |
+| Capcom vs. SNK - Millennium Fight 2000 Pro.bin | cvsgd.bin |
+| Chaos Field.bin | cfield.bin |
+| Guilty Gear XX #Reload (Rev A).bin | ggxxrl.bin |
+| Guilty Gear XX Slash (Rev A).bin | ggxxsla.bin |
+| Jingi Storm - The Arcade.bin | jingystm.bin |
+| Kurukuru Chameleon.bin | kurucham.bin |
+| Mamonoro.bin | mamonoro.bin |
+| Melty Blood Act Cadenza.bin | meltybld.bin |
+| Melty Blood Act Cadenza (Ver B).bin | meltyb.bin |
+| Melty Blood Act Cadenza (Ver B2).bin | meltyba.bin |
+| Moeru Casinyo.bin | moeru.bin |
+| Psyvariar 2 - The Will To Fabricate.bin | psyvar2.bin |
+| Senko No Ronde.bin | senko.bin |
+| Senko No Ronde (Rev A).bin | senkoo.bin |
+| Senko No Ronde Special.bin | senkosp.bin |
+| Shooting Love 2007.bin | sl2007.bin |
+| Street Fighter Zero 3 Upper.bin | sfz3ugd.bin |
+| Trigger Heart Exelica (Rev A).bin | trgheart.bin |
+| Trizeal.bin | trizeal.bin |
 
 ### Force JP BIOS
 
-If you want to force the JP BIOS, append the LST filename to include `(Japan)`. It's important to note that `Karous (Japan).lst` will load the JP BIOS while `Karous Japan.lst` will load the US BIOS as its missing `(` and `)` around `Japan`.
+If you want to force the JP BIOS, append the BIN filename to include `(Japan)`. It's important to note that `Karous (Japan).bin` will load the JP BIOS while `Karous Japan.bin` will load the US BIOS as its missing `(` and `)` around `Japan`.
 
 ## Atomiswave/Naomi Roms
 
 ### Rom Formats
 
-You will need roms that worked on nullDC Naomi. These will typically be `.lst`/`.bin` or `.lst`/`.dat` pairs.
+With the most recent update to the core via binary or source, `.lst` files are **no longer required**. Direct loading of `.bin` or `.dat` files is supported.
 
-Place your `.lst`/`.bin` or `.lst`/`.dat` pairs files in:
+For cleanliness, from your atomiswave or naomi roms folder, delete all `*.lst` files and delete all `*.nvmem` files.
+
+To ensure previous game assignments will continue to work, rename all `*.lst.eeprom` files to `*.bin.eeprom`.
+
+Place your `.bin` or `.dat` files in:
 
 `/home/pigaming/RetroPie/roms/naomi` for Naomi 
 
@@ -103,12 +107,6 @@ And
 If you prefer not to split your roms between Naomi and Atomiswave, either folder will work and launch the game without issue.
 
 **Note:** Mame roms are not supported. Atomiswave to Naomi GD-Rom converted roms are supported.
-
-### LST Files
-- [Libretro Official](https://github.com/libretro/reicast-emulator/tree/master/lst)
-- [Verified Atomiswave](https://github.com/Retro-Arena/xu4-bins/tree/master/lst-atomiswave)
-- [Verified Naomi](https://github.com/Retro-Arena/xu4-bins/tree/master/lst-naomi)
-- [Mame Format (Untested)](https://github.com/Retro-Arena/xu4-bins/tree/master/lst)
 
 ## Error Codes
 
