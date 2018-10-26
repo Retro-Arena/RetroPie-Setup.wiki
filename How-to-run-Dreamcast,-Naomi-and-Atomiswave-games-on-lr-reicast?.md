@@ -94,7 +94,7 @@ With the most recent update to the core via binary or source, `.lst` files are *
 
 For cleanliness, from your atomiswave or naomi roms folder, delete all `*.lst` files and delete all `*.nvmem` files.
 
-To ensure previous game assignments will continue to work, rename all `*.lst.eeprom` files to `*.bin.eeprom`.
+To ensure previous game assignments will continue to work, rename all `*.lst.eeprom` files to `*.bin.eeprom` or `*.dat.eeprom` (depending on the filename of your rom)
 
 Place your `.bin` or `.dat` files in:
 
