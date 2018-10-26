@@ -116,7 +116,7 @@ If you get an error code during boot, you will need to enter TEST mode. To do th
 
 Display: THIS GAME IS NOT ACCEPTABLE BY MAIN BOARD.
 
-Resolution: The game isn't compatible with US BIOS, either rename the LST file in the table above or append it with `(Japan)`
+Resolution: The game isn't compatible with US BIOS, either rename the BIN file in the table above or append it with `(Japan)`
 ****
 ### CAUTION 51
 
