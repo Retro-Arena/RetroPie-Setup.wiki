@@ -6,7 +6,7 @@
 
 3. Use WinSCP or other SSH tool to transfer all the folders and files from `/home/pigaming/RetroPie/roms` to your Windows PC (i.e., `D:\RetroPie\roms`)
 
-4. Use Windows Explorer to transfer all the contents of `D:\RetroPie\roms` to `X:\retropie-mount\roms` where X is your external USB drive. There should be only the `roms` folder in `retropie-mount`
+4. Use Windows Explorer to transfer all the contents of `D:\RetroPie\roms` to `X:\retropie-mount\roms` where X is your external USB drive. There should be only the `roms` folder within `retropie-mount`
 
 5. Use Windows Explorer to transfer the rest of your files to the USB drive in their respective folders
 
