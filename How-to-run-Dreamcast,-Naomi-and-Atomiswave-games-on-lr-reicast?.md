@@ -39,9 +39,10 @@ Currently, CHDv4 files are supported. CHDv5 is supported with some audio looping
 
 ### BIOS Instructions
 
-Download `naomi.zip` Mame BIOS pack
+Download the Mame BIOS pack. Inside the `naomi.zip` file:
 
-Extract `epr-21576g.ic27` and rename it as `naomi_boot_jp.bin`. This is the Japanese BIOS. In the same zip file, extract `epr-21577e.ic27` and rename it as `naomi_boot_us.bin`. This is the US BIOS.
+* Extract `epr-21576g.ic27` and rename it as `naomi_boot_jp.bin`. This is the Japanese BIOS.
+* Extract `epr-21577e.ic27` and rename it as `naomi_boot_us.bin`. This is the US BIOS.
 
 Place your BIOS files in:
 
@@ -50,15 +51,15 @@ Place your BIOS files in:
 * naomi_boot_jp.bin
 * naomi_boot_us.bin
 
-For Mame style roms, you will need:
+For Mame style roms, in addition to the two bin files above, you will need:
 
-* naomi.zip
-* naomigd.zip
 * awbios.zip
 * airlbios.zip
 * f355bios.zip
 * f355dlx.zip
 * hod2bios.zip
+* naomi.zip
+* naomigd.zip
 
 | File | Region | md5sum | CRC32 | Comment |
 | :--: | :--: | :--: | :--: | :--: |
