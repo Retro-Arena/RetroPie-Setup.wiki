@@ -58,29 +58,82 @@ Place your BIOS files in:
 ### BIOS Selector
 The ORA v1.5 image has an automatic US or JP BIOS selector. Some games such as `Capcom vs. SNK - Millennium Fight 2000 Pro` will only boot with the JP BIOS. Other games such as `Cannon Spike` will load the US region version with English localization if the US BIOS is used.
 
-By default, the following BIN filenames below will load the JP BIOS, otherwise it will load the US BIOS. To get the most recent list, update RetroPie-Setup script. You can choose to use either the long name or Mame naming format for your BIN files.
+By default, the following filenames below will load the JP BIOS, otherwise it will load the US BIOS. To get the most recent list, update RetroPie-Setup script. You can choose to use either the long name or Mame format.
 
-| Long Name | Mame Format |
-| :--: | :--: |
-| Capcom vs. SNK - Millennium Fight 2000 Pro.bin | cvsgd.bin |
-| Chaos Field.bin | cfield.bin |
-| Guilty Gear XX #Reload (Rev A).bin | ggxxrl.bin |
-| Guilty Gear XX Slash (Rev A).bin | ggxxsla.bin |
-| Jingi Storm - The Arcade.bin | jingystm.bin |
-| Kurukuru Chameleon.bin | kurucham.bin |
-| Mamonoro.bin | mamonoro.bin |
-| Melty Blood Act Cadenza.bin | meltybld.bin |
-| Melty Blood Act Cadenza (Ver B).bin | meltyb.bin |
-| Melty Blood Act Cadenza (Ver B2).bin | meltyba.bin |
-| Moeru Casinyo.bin | moeru.bin |
-| Psyvariar 2 - The Will To Fabricate.bin | psyvar2.bin |
-| Senko No Ronde.bin | senko.bin |
-| Senko No Ronde (Rev A).bin | senkoo.bin |
-| Senko No Ronde Special.bin | senkosp.bin |
-| Shooting Love 2007.bin | sl2007.bin |
-| Street Fighter Zero 3 Upper.bin | sfz3ugd.bin |
-| Trigger Heart Exelica (Rev A).bin | trgheart.bin |
-| Trizeal.bin | trizeal.bin |
+* Capcom vs. SNK - Millennium Fight 2000 Pro.bin
+* Guilty Gear XX #Reload (Rev A).bin
+* Guilty Gear XX Slash (Rev A).bin
+* Jingi Storm - The Arcade.bin
+* Kurukuru Chameleon.bin
+* Mamonoro.bin
+* Melty Blood Act Cadenza.bin
+* Melty Blood Act Cadenza (Ver B).bin
+* Melty Blood Act Cadenza (Ver B2).bin
+* Moeru Casinyo.bin
+* Psyvariar 2 - The Will To Fabricate.bin
+* Senko No Ronde.bin
+* Senko No Ronde (Rev A).bin
+* Senko No Ronde Special.bin
+* Shooting Love 2007.bin
+* Street Fighter Zero 3 Upper.bin
+* Trigger Heart Exelica (Rev A).bin
+* Trizeal.bin
+
+Mame Format
+* ausfache
+* azumanga
+* bdrdown
+* chocomk
+* cvsgd
+* derbyoc
+* derbyoc2
+* dybb99
+* dybbnao
+* ggram2
+* ggxxac
+* ggxxrl
+* ggxxrlo
+* ggxxsla
+* ikaruga
+* inunoos
+* jingystm
+* kurucham
+* lupinsho
+* luptype
+* mamonoro
+* marstv
+* mbaa
+* mbaao
+* meltyb
+* meltybld
+* meltyblo
+* meltybo
+* moeru
+* psyvar2
+* qmegamis
+* quizqgd
+* radirgy
+* radirgyn
+* radirgyo
+* rhytngk
+* senko
+* senkoo
+* shangril
+* shikgam2
+* sl2007
+* ss2005
+* ss2005o
+* starseek
+* suchie3
+* takoron
+* tduno
+* tetkiwam
+* trgheart
+* trghearto
+* trizeal
+* undefeat
+* usagiym
+* zunou
 
 ### Force JP BIOS
 
