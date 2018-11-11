@@ -31,7 +31,7 @@ Place your `.cdi`, `.gdi`, or `.chd` files in:
 
 `/home/pigaming/RetroPie/roms/dreamcast`
 
-Currently, CHDv4 files are supported. CHDv5 works with some performance issues.
+Currently, CHDv4 files are supported. CHDv5 is supported with some audio looping issues.
 
 # Atomiswave/Naomi
 
@@ -39,9 +39,9 @@ Currently, CHDv4 files are supported. CHDv5 works with some performance issues.
 
 ### BIOS Instructions
 
-Download `naomi.zip` BIOS pack that is used for Demul emulator.
+Download `naomi.zip` Mame BIOS pack
 
-Extract `epr-21576g.bin` and rename it as `naomi_boot_jp.bin`. This is the Japanese BIOS. In the same zip file, extract `epr-21577e.bin` and rename it as `naomi_boot_us.bin`. This is the US BIOS.
+Extract `epr-21576g.ic27` and rename it as `naomi_boot_jp.bin`. This is the Japanese BIOS. In the same zip file, extract `epr-21577e.ic27` and rename it as `naomi_boot_us.bin`. This is the US BIOS.
 
 Place your BIOS files in:
 
@@ -50,16 +50,25 @@ Place your BIOS files in:
 * naomi_boot_jp.bin
 * naomi_boot_us.bin
 
+For Mame style roms, you will need:
+
+* naomi.zip
+* naomigd.zip
+* awbios.zip
+* airlbios.zip
+* f355bios.zip
+* f355dlx.zip
+* hod2bios.zip
+
 | File | Region | md5sum | CRC32 | Comment |
 | :--: | :--: | :--: | :--: | :--: |
 | naomi_boot_jp.bin | Japan | 3bffafac42a7767d8dcecf771f5552ba | | |
 | naomi_boot_us.bin | USA | 3aad8a5fbbd4f037306bba346a571241 | | |
 
 ### BIOS Selector
-The ORA v1.5 image has an automatic US or JP BIOS selector. Some games such as `Capcom vs. SNK - Millennium Fight 2000 Pro` will only boot with the JP BIOS. Other games such as `Cannon Spike` will load the US region version with English localization if the US BIOS is used.
+The ORA v1.5 image has an automatic US or JP BIOS selector. Some games such as `Capcom vs. SNK - Millennium Fight 2000 Pro` will only boot with the JP BIOS. By default, the following filenames below will load the JP BIOS, otherwise it will load the US BIOS. To get the most recent list, update RetroPie-Setup script.
 
-By default, the following filenames below will load the JP BIOS, otherwise it will load the US BIOS. To get the most recent list, update RetroPie-Setup script. You can choose to use either the long name or Mame format.
-
+Long Name Format (.bin)
 * Capcom vs. SNK - Millennium Fight 2000 Pro.bin
 * Guilty Gear XX #Reload (Rev A).bin
 * Guilty Gear XX Slash (Rev A).bin
@@ -79,7 +88,7 @@ By default, the following filenames below will load the JP BIOS, otherwise it wi
 * Trigger Heart Exelica (Rev A).bin
 * Trizeal.bin
 
-Mame Format
+Mame Format (.bin or .zip for actual Mame roms)
 * ausfache
 * azumanga
 * bdrdown
@@ -145,11 +154,11 @@ If you want to force the JP BIOS, append the BIN filename to include `(Japan)`. 
 
 With the most recent update to the core via binary or source, `.lst` files are **no longer required**. Direct loading of `.bin` or `.dat` files is supported.
 
-For cleanliness, from your atomiswave or naomi roms folder, delete all `*.lst` files and delete all `*.nvmem` files.
+For cleanliness, from your atomiswave or naomi roms folder, delete all `*.lst` files and delete all `*.nvmem` files. To ensure previous game assignments will continue to work, rename all `*.lst.eeprom` files to `*.bin.eeprom` or `*.dat.eeprom` or `*.zip.eeprom` (depending on the file extension of your rom).
 
-To ensure previous game assignments will continue to work, rename all `*.lst.eeprom` files to `*.bin.eeprom` or `*.dat.eeprom` (depending on the file extension of your rom)
+Mame roms are supported if you update the core from source. Mame roms that uses `chd` files are **not yet supported.**
 
-Place your `.bin` or `.dat` files in:
+Place your `.bin`, `.dat`, or `.zip` files in:
 
 `/home/pigaming/RetroPie/roms/naomi` for Naomi 
 
@@ -158,8 +167,6 @@ And
 `/home/pigaming/RetroPie/roms/atomiswave` for Atomiswave
 
 If you prefer not to split your roms between Naomi and Atomiswave, either folder will work and launch the game without issue.
-
-**Note:** Mame roms are not supported. Atomiswave to Naomi GD-Rom converted roms are supported.
 
 ## Error Codes
 
