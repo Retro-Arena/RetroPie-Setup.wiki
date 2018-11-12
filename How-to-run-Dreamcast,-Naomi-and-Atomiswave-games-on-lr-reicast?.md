@@ -147,7 +147,7 @@ Mame Format (.bin or .zip for actual Mame roms)
 
 ### Force JP BIOS
 
-If you want to force the JP BIOS, append the BIN filename to include `(Japan)`. It's important to note that `Karous (Japan).bin` will load the JP BIOS while `Karous Japan.bin` will load the US BIOS as its missing `(` and `)` around `Japan`.
+If you want to force the JP BIOS, append the BIN filename to include `(Japan)`. It's important to note that `Karous (Japan).bin` will load the JP BIOS while `Karous Japan.bin` will load the US BIOS as its missing `(` and `)` around `Japan`. Do not rename your `.zip` Mame roms as they will not load.
 
 ## Atomiswave/Naomi Roms
 
