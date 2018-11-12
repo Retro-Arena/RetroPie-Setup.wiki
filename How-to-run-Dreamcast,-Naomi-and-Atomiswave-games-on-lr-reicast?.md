@@ -51,6 +51,11 @@ Place your BIOS files in:
 * naomi_boot_jp.bin
 * naomi_boot_us.bin
 
+| File | Region | md5sum | CRC32 | Comment |
+| :--: | :--: | :--: | :--: | :--: |
+| naomi_boot_jp.bin | Japan | 3bffafac42a7767d8dcecf771f5552ba | | |
+| naomi_boot_us.bin | USA | 3aad8a5fbbd4f037306bba346a571241 | | |
+
 For Mame style roms, in addition to the two bin files above, you will need:
 
 * awbios.zip
@@ -60,11 +65,6 @@ For Mame style roms, in addition to the two bin files above, you will need:
 * hod2bios.zip
 * naomi.zip
 * naomigd.zip
-
-| File | Region | md5sum | CRC32 | Comment |
-| :--: | :--: | :--: | :--: | :--: |
-| naomi_boot_jp.bin | Japan | 3bffafac42a7767d8dcecf771f5552ba | | |
-| naomi_boot_us.bin | USA | 3aad8a5fbbd4f037306bba346a571241 | | |
 
 ### BIOS Selector
 The ORA v1.5 image has an automatic US or JP BIOS selector. Some games such as `Capcom vs. SNK - Millennium Fight 2000 Pro` will only boot with the JP BIOS. By default, the following filenames below will load the JP BIOS, otherwise it will load the US BIOS. To get the most recent list, update RetroPie-Setup script.
