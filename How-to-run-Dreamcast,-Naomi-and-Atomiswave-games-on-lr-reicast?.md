@@ -39,57 +39,19 @@ Currently, CHDv4 files are supported. CHDv5 is supported with some audio looping
 
 ### BIOS Instructions
 
-Download the Mame BIOS pack. Inside the `naomi.zip` file:
+Download the Mame BIOS pack. Place the following BIOS files to `/home/pigaming/RetroPie/BIOS/dc`
 
-* Extract `epr-21576g.ic27` and rename it as `naomi_boot_jp.bin`. This is the Japanese BIOS.
-* Extract `epr-21577e.ic27` and rename it as `naomi_boot_us.bin`. This is the US BIOS.
-
-Place your BIOS files in:
-
-`/home/pigaming/RetroPie/BIOS/dc`
-
-* naomi_boot_jp.bin
-* naomi_boot_us.bin
-
-| File | Region | md5sum | CRC32 | Comment |
-| :--: | :--: | :--: | :--: | :--: |
-| naomi_boot_jp.bin | Japan | 3bffafac42a7767d8dcecf771f5552ba | | |
-| naomi_boot_us.bin | USA | 3aad8a5fbbd4f037306bba346a571241 | | |
-
-For Mame style roms, in addition to the two bin files above, you will need:
-
-* awbios.zip
 * airlbios.zip
+* awbios.zip
 * f355bios.zip
 * f355dlx.zip
 * hod2bios.zip
 * naomi.zip
-* naomigd.zip
 
 ### BIOS Selector
-The ORA v1.5 image has an automatic US or JP BIOS selector. Some games such as `Capcom vs. SNK - Millennium Fight 2000 Pro` will only boot with the JP BIOS. By default, the following filenames below will load the JP BIOS, otherwise it will load the US BIOS. To get the most recent list, update RetroPie-Setup script.
+The emulator now allows you to select the appropriate BIOS via RetroArch RGUI `Options` -> `Region`. The default region is `USA`.
 
-Long Name Format (.bin)
-* Capcom vs. SNK - Millennium Fight 2000 Pro.bin
-* Guilty Gear XX #Reload (Rev A).bin
-* Guilty Gear XX Slash (Rev A).bin
-* Jingi Storm - The Arcade.bin
-* Kurukuru Chameleon.bin
-* Mamonoro.bin
-* Melty Blood Act Cadenza.bin
-* Melty Blood Act Cadenza (Ver B).bin
-* Melty Blood Act Cadenza (Ver B2).bin
-* Moeru Casinyo.bin
-* Psyvariar 2 - The Will To Fabricate.bin
-* Senko No Ronde.bin
-* Senko No Ronde (Rev A).bin
-* Senko No Ronde Special.bin
-* Shooting Love 2007.bin
-* Street Fighter Zero 3 Upper.bin
-* Trigger Heart Exelica (Rev A).bin
-* Trizeal.bin
-
-Mame Format (.bin or .zip for actual Mame roms)
+The following Mame roms must use `Japan` as the region:
 * ausfache
 * azumanga
 * bdrdown
@@ -145,19 +107,11 @@ Mame Format (.bin or .zip for actual Mame roms)
 * usagiym
 * zunou
 
-### Force JP BIOS
-
-If you want to force the JP BIOS, append the BIN filename to include `(Japan)`. It's important to note that `Karous (Japan).bin` will load the JP BIOS while `Karous Japan.bin` will load the US BIOS as its missing `(` and `)` around `Japan`. Do not rename your `.zip` Mame roms as they will not load.
-
 ## Atomiswave/Naomi Roms
 
 ### Rom Formats
 
-With the most recent update to the core via binary or source, `.lst` files are **no longer required**. Direct loading of `.bin` or `.dat` files is supported.
-
-For cleanliness, from your atomiswave or naomi roms folder, delete all `*.lst` files and delete all `*.nvmem` files. To ensure previous game assignments will continue to work, rename all `*.lst.eeprom` files to `*.bin.eeprom` or `*.dat.eeprom` or `*.zip.eeprom` (depending on the file extension of your rom).
-
-Mame roms are supported if you update the core from source. Mame roms that uses `chd` files are **not yet supported.**
+Mame roms are now supported if you update the core from source. Direct loading of bin or dat files are supported and use the same BIOS selection as described above.
 
 Place your `.bin`, `.dat`, or `.zip` files in:
 
@@ -193,4 +147,6 @@ Resolution: Enter TEST mode. Go to `System Assignments` -> `Monitor Type` -> `Ve
 
 ## Atomiswave/Naomi Compatibility List
 
-[Click here for the Atomiswave-Naomi Compatibility list for the XU4 only!](https://docs.google.com/spreadsheets/d/1DAFY-dUV4UgJVQ7_f3c-xo9gKSroeOID-f6rQksi0p0)
+[Click here for the BIN/DAT Compatibility List Only](https://docs.google.com/spreadsheets/d/1DAFY-dUV4UgJVQ7_f3c-xo9gKSroeOID-f6rQksi0p0)
+
+**Mame compatibility list is in progress.**
