@@ -39,7 +39,9 @@ Currently, CHDv4 files are supported. CHDv5 is supported with some audio looping
 
 ### BIOS Instructions
 
-Download the Mame BIOS pack. Place the following BIOS files to `/home/pigaming/RetroPie/BIOS/dc`
+Download the Mame BIOS pack. Place the following BIOS files in:
+
+`/home/pigaming/RetroPie/BIOS/dc`
 
 * airlbios.zip
 * awbios.zip
