@@ -51,11 +51,11 @@ Download the Mame BIOS pack. Place the following BIOS files in:
 * naomi.zip
 
 ### BIOS Selector
-The emulator allows you to select the appropriate BIOS via RetroArch RGUI `Options` -> `Region`. The default region is `USA`.
+The emulator allows you to select the appropriate BIOS via RetroArch RGUI `Options` -> `Region`. The default region is `USA`. You can also select `Japan` and `Europe` which is actually the Export BIOS.
 
-RetroArch allows you to save per rom setting by selecting the name of the rom in `Options` menu (hint: it's the very first option you can select).
+RetroArch allows you to save per ROM setting by selecting the name of the ROM in `Options` menu (hint: it's the top first option).
 
-The following Mame roms must use `Japan` as the region in Options menu:
+The following Mame ROMS must use `Japan` as the Region in Options menu.
 * ausfache
 * azumanga
 * bdrdown
@@ -129,14 +129,14 @@ If you prefer not to split your roms between Naomi and Atomiswave, either folder
 
 ## Error Codes
 
-If you get an error code during boot, you will need to enter TEST mode. To do this, go to RetroArch RGUI Quick Menu then `Options` and enable `Allow Naomi service buttons`. You can enter TEST mode via L3 button and R3 to cycle thru menu items.
+If you get an error code during boot, you will need to enter TEST mode. To do this, go to RetroArch RGUI then `Options` and enable `Allow Naomi service buttons`. You can enter TEST mode via L3 button and R3 to cycle thru menu items.
 
 ### ERROR 02
 
 Display: THIS GAME IS NOT ACCEPTABLE BY MAIN BOARD.
 
-Resolution: The game isn't compatible with US BIOS, either rename the BIN file in the table above or append it with `(Japan)`
-****
+Resolution: The game isn't compatible with the USA BIOS, Select `(Japan)` as the Region in RetroArch RGUI Options.
+
 ### CAUTION 51
 
 Display: GAME ASSIGNMENTS ARE INCORRECT. SET CORRECTLY IN SYSTEM ASSIGNMENTS OF TEST MODE.
@@ -147,7 +147,7 @@ Resolution: Enter TEST mode. Go to `System Assignments` -> `Cabinet Type` -> `1P
 
 Display: GAME ASSIGNMENTS ARE INCORRECT. SET CORRECTLY IN SYSTEM ASSIGNMENTS OF TEST MODE.
 
-Resolution: Enter TEST mode. Go to `System Assignments` -> `Monitor Type` -> `Vertical`
+Resolution: Enter TEST mode. Go to `System Assignments` -> `Monitor Type` -> `Vertical`. This will cause the game to display sideways, set the Screen Orientation to `Vertical` in RetroArch RGUI Options menu.
 
 ## Atomiswave/Naomi Compatibility List
 
