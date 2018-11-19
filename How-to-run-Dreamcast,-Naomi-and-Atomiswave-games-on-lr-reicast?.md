@@ -135,7 +135,7 @@ If you get an error code during boot, you will need to enter TEST mode. To do th
 
 Display: THIS GAME IS NOT ACCEPTABLE BY MAIN BOARD.
 
-Resolution: The game isn't compatible with the USA BIOS, Select `(Japan)` as the Region in RetroArch RGUI Options.
+Resolution: The game isn't compatible with the USA BIOS, Select `Japan` as the Region in RetroArch RGUI Options.
 
 ### CAUTION 51
 
