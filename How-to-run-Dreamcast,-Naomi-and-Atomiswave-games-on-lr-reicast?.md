@@ -111,7 +111,7 @@ The following Mame roms must use `Japan` as the region:
 
 ### Rom Formats
 
-Mame roms are now supported if you update the core from binary or source. Direct loading of BIN/DAT files are supported and use the same BIOS selection as described above.
+Mame roms are now supported after updating the core from binary or source. Direct loading of BIN/DAT files are supported and use the same BIOS selection as described above.
 
 Place your `.bin`, `.dat`, or `.zip` files in:
 
