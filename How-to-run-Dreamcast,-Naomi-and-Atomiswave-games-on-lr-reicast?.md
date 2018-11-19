@@ -51,7 +51,7 @@ Download the Mame BIOS pack. Place the following BIOS files in:
 * naomi.zip
 
 ### BIOS Selector
-The emulator allows you to select the appropriate BIOS via RetroArch RGUI `Options` -> `Region`. The default region is `USA`.
+The emulator allows you to select the appropriate BIOS via RetroArch RGUI `Options` -> `Region`. The default region is `USA`. RetroArch allows you to save per rom setting by selecting the name of the rom in `Options` menu (hint: it's the very first option you can select).
 
 The following Mame roms must use `Japan` as the region:
 * ausfache
