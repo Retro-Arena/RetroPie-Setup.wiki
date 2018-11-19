@@ -49,7 +49,7 @@ Download the Mame BIOS pack. Place the following BIOS files to `/home/pigaming/R
 * naomi.zip
 
 ### BIOS Selector
-The emulator now allows you to select the appropriate BIOS via RetroArch RGUI `Options` -> `Region`. The default region is `USA`.
+The emulator allows you to select the appropriate BIOS via RetroArch RGUI `Options` -> `Region`. The default region is `USA`.
 
 The following Mame roms must use `Japan` as the region:
 * ausfache
@@ -111,7 +111,7 @@ The following Mame roms must use `Japan` as the region:
 
 ### Rom Formats
 
-Mame roms are now supported if you update the core from source. Direct loading of bin or dat files are supported and use the same BIOS selection as described above.
+Mame roms are now supported if you update the core from binary or source. Direct loading of BIN/DAT files are supported and use the same BIOS selection as described above.
 
 Place your `.bin`, `.dat`, or `.zip` files in:
 
