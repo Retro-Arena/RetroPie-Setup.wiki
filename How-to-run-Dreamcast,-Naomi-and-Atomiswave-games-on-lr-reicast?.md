@@ -111,6 +111,11 @@ The following Mame ROMS must use `Japan` as the Region in Options menu.
 * usagiym
 * zunou
 
+### Reipack
+If you'd like to skip all of the steps required to make a rom work, then you can opt to use the Reipack. Details are inside the ZIP file linked below.
+
+https://github.com/Retro-Arena/xu4-bins/raw/master/Reipack.zip
+
 ## Atomiswave/Naomi Roms
 
 ### Rom Formats
