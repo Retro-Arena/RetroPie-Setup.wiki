@@ -156,6 +156,6 @@ Resolution: Enter TEST mode. Go to `System Assignments` -> `Monitor Type` -> `Ve
 
 ## Atomiswave/Naomi Compatibility List
 
-[Click here for the BIN/DAT Compatibility List Only](https://docs.google.com/spreadsheets/d/1DAFY-dUV4UgJVQ7_f3c-xo9gKSroeOID-f6rQksi0p0)
+The spreadsheet has been updated with BIN and Mame tabs. The BIN tab is outdated. The Mame tab has a list of roms to stay away from as they have issues.
 
-**Mame compatibility list is in progress.**
+[Click here](https://docs.google.com/spreadsheets/d/1DAFY-dUV4UgJVQ7_f3c-xo9gKSroeOID-f6rQksi0p0)
