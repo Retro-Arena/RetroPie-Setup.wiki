@@ -1,5 +1,7 @@
 ## Recommended Steps
 
+Update RetroPie-Setup script prior to completing the steps below. It is important to note that only the `roms` folder is mounted on the USB drive. All other folders such as the `BIOS`, `retropiemenu`, and `splashscreens` are still located in the SD card.
+
 1. Format the USB drive using FAT32 or NTFS
 
 2. Plugin the drive to your Windows PC and create a new folder `retropie-mount` on the root of the drive
@@ -13,4 +15,6 @@
 6. Safely eject your USB drive and plug in to the Odroid XU4. If it's a USB 3.0 drive, use one of the blue USB ports out front.
 
 7. Reboot the system and it will automatically mount and use the files on the USB drive instead of the SD card.
+
+SD card `/home/pigaming/RetroPie/roms` = USB drive `X:\retropie-mount\roms`
 
