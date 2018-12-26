@@ -1,4 +1,4 @@
-### Important Notes:
+### Important Notes
 1. retropie-mount does **not** perform any automatic copying of files from SD card to the USB drive.
 2. Only the `roms` folder is mounted on the USB drive.
 3. All other folders such as the `BIOS`, `retropiemenu`, and `splashscreens` are still located in the SD card. You do **not** need to copy them to the USB drive.
