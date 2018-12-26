@@ -5,7 +5,7 @@
 
 ### Instructions
 
-Perform an `Update Scripts` prior to completing the steps below.
+Perform an `Update Scripts` command within TheRA-Setup prior to completing the steps below.
 
 1. Format the USB drive using FAT32 or NTFS
 
