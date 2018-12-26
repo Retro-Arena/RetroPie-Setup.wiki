@@ -1,8 +1,11 @@
-## Recommended Steps
+### Important Notes:
+1. retropie-mount does **not** perform any automatic copying of files from SD to HDD.
+2. Only the `roms` folder is mounted on the USB drive.
+3. All other folders such as the `BIOS`, `retropiemenu`, and `splashscreens` are still located in the SD card. 
 
-Perform an `Update Scripts` prior to completing the steps below. It is important to note that only the `roms` folder is mounted on the USB drive.
+### Instructions
 
-All other folders such as the `BIOS`, `retropiemenu`, and `splashscreens` are still located in the SD card. Also note that retropie-mount does **not** perform any automatic copying of files from SD to HDD.
+Perform an `Update Scripts` prior to completing the steps below.
 
 1. Format the USB drive using FAT32 or NTFS
 
