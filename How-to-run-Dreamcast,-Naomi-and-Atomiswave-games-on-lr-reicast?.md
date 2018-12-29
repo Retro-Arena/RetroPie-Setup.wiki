@@ -31,7 +31,7 @@ Place your `.cdi`, `.gdi`, or `.chd` files in:
 
 `/home/pigaming/RetroPie/roms/dreamcast`
 
-Currently, CHDv4 files are supported. CHDv5 is supported with some audio looping issues.
+For .chd files, use the latest chdman.exe from Mame.
 
 # Atomiswave/Naomi
 
@@ -120,7 +120,7 @@ https://github.com/Retro-Arena/xu4-bins/raw/master/Reipack.zip
 
 ### Rom Formats
 
-Mame roms are now supported after updating the core from binary or source. Direct loading of BIN/DAT files are supported and use the same BIOS selection as described above.
+Mame roms are now supported after updating the core from binary or source. Use roms from Mame 0.198 or higher for best compatibility. Direct loading of BIN/DAT files are supported and use the same BIOS selection as described above.
 
 Place your `.bin`, `.dat`, or `.zip` files in:
 
